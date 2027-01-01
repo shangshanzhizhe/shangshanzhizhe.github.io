@@ -2,9 +2,14 @@
 (function(){
   var root=document.documentElement, KEY='skin';
   function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  /* leaving the cyberpunk skin removes the video player, which stops the music */
+  function stopTrack(){
+    var p=document.querySelectorAll('.np-player');
+    for(var i=0;i<p.length;i++){if(p[i]._orig!=null&&p[i].querySelector('iframe')){p[i].innerHTML=p[i]._orig}}
+  }
   function apply(on){
     if(on){root.setAttribute('data-skin','cyber');root.setAttribute('data-theme','dark')}
-    else{root.removeAttribute('data-skin');root.removeAttribute('data-theme')}
+    else{root.removeAttribute('data-skin');root.removeAttribute('data-theme');stopTrack()}
     var b=document.querySelectorAll('.skin-btn');
     for(var i=0;i<b.length;i++){b[i].setAttribute('aria-pressed',on?'true':'false');b[i].textContent=on?'Standard':'Cyberpunk'}
   }
@@ -106,5 +111,5 @@ document.addEventListener('click',function(e){
   f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&start='+start+'&rel=0';
   f.title='Marshmello, Alone (official video)';
   f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true; f.referrerPolicy='strict-origin-when-cross-origin';
-  box.innerHTML=''; box.appendChild(f);
+  box._orig=box.innerHTML; box.innerHTML=''; box.appendChild(f);
 });
