@@ -96,3 +96,15 @@
   document.addEventListener('DOMContentLoaded',function(){greet();hud()});
   new MutationObserver(function(){greet();hud()}).observe(root,{attributes:true,attributeFilter:['data-skin']});
 })();
+
+/* Favourite track: the YouTube player is created only after a press on play. */
+document.addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('.np-play'):null; if(!b)return;
+  var box=b.parentNode, id=box.getAttribute('data-yt'), start=parseInt(box.getAttribute('data-start'),10)||0;
+  if(!/^[\w-]{11}$/.test(id))return;
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&start='+start+'&rel=0';
+  f.title='Marshmello, Alone (official video)';
+  f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true; f.referrerPolicy='strict-origin-when-cross-origin';
+  box.innerHTML=''; box.appendChild(f);
+});
