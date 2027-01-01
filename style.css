@@ -404,3 +404,5 @@ body.home::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5
 @media (prefers-reduced-motion:no-preference){.buddy svg{animation:bud-bob .52s ease-in-out infinite alternate}.buddy .eye{animation:bud-blink 4s steps(1) infinite;transform-box:fill-box;transform-origin:center}}
 @keyframes bud-bob{to{transform:translateY(-3px) rotate(-3deg)}}
 @keyframes bud-blink{0%,94%,100%{transform:none}96%{transform:scaleY(.15)}}
+/* Mac trackpads: stop the page from being dragged past its top or bottom edge (rubber-band overscroll). */
+html{overscroll-behavior-y:none}
