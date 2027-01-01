@@ -305,3 +305,73 @@ body.home::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5
 .kit-grid h3{font-family:var(--display);font-weight:500;font-size:1.35rem;margin:0 0 6px;overflow-wrap:anywhere}
 .kit-grid p{margin:0;font-size:15px;color:var(--muted)}
 @media (max-width:760px){.kit-cols{grid-template-columns:1fr}}
+
+/* ---------- skin switch button ---------- */
+.skin-btn{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--flip);background:none;border:1px solid var(--flip);border-radius:999px;padding:4px 12px;cursor:pointer;line-height:1.4;transition:background .2s,color .2s,box-shadow .2s}
+.skin-btn:hover{background:var(--flip);color:var(--paper)}
+
+/* ---------- cyberpunk skin ---------- */
+:root[data-skin="cyber"]{
+  color-scheme:dark;
+  --paper:#07060f; --surface:#0f0d1f; --ink:#e9f7ff; --muted:#8a93b8; --rule:#2a2552;
+  --teal:#00f0ff; --flip:#ff2bd6; --flip-soft:#2a0b2e; --ochre:#fcee0a; --night:#030208;
+  --band-ant:#0a0d1c; --band-cen:#160a1f; --band-plateau:#07121f;
+  --display:"Orbitron","IBM Plex Mono",ui-monospace,monospace;
+  --body:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+[data-skin="cyber"] body{font-size:16px;letter-spacing:.01em;
+  background-image:linear-gradient(rgba(0,240,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,.055) 1px,transparent 1px);background-size:44px 44px}
+/* scanlines + vignette over everything */
+[data-skin="cyber"] body::before{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.26) 0 1px,transparent 1px 3px),radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55) 100%)}
+[data-skin="cyber"] body.home::after{opacity:0}
+[data-skin="cyber"] ::selection{background:var(--flip);color:#000}
+[data-skin="cyber"] a{text-decoration-color:var(--teal)}
+[data-skin="cyber"] a:hover{color:var(--teal);text-shadow:0 0 10px var(--teal)}
+[data-skin="cyber"] h1,[data-skin="cyber"] h2,[data-skin="cyber"] h3,[data-skin="cyber"] .foot .big{font-weight:700;letter-spacing:.01em;text-transform:uppercase}
+[data-skin="cyber"] .statement,[data-skin="cyber"] .chapter h2,[data-skin="cyber"] .kit h2,[data-skin="cyber"] .foot .big,[data-skin="cyber"] .cv-head h1{
+  font-size:clamp(1.7rem,4.1vw,3.3rem);line-height:1.12;text-shadow:0 0 18px rgba(0,240,255,.45),2px 0 0 rgba(255,43,214,.55),-2px 0 0 rgba(0,240,255,.55)}
+[data-skin="cyber"] .statement em{font-style:normal;color:var(--flip);text-shadow:0 0 22px var(--flip)}
+[data-skin="cyber"] .kit h2 span{text-shadow:none;font-weight:400}
+[data-skin="cyber"] .locus,[data-skin="cyber"] .eyebrow{color:var(--ochre)}
+[data-skin="cyber"] .locus::before,[data-skin="cyber"] .eyebrow::before{content:"> "}
+[data-skin="cyber"] .locus::after{content:"_";animation:cy-blink 1s steps(1) infinite}
+[data-skin="cyber"] .site-nav{background:rgba(7,6,15,.78);border-bottom-color:var(--teal);box-shadow:0 0 18px rgba(0,240,255,.25)}
+[data-skin="cyber"] .site-nav .who{color:var(--teal);text-shadow:0 0 10px var(--teal)}
+[data-skin="cyber"] .skin-btn{border-radius:0;color:#000;background:var(--ochre);border-color:var(--ochre);font-weight:500;clip-path:polygon(0 0,100% 0,100% 62%,calc(100% - 8px) 100%,0 100%);box-shadow:0 0 14px rgba(252,238,10,.5)}
+[data-skin="cyber"] .skin-btn:hover{background:var(--teal);border-color:var(--teal);color:#000}
+[data-skin="cyber"] .chapter,[data-skin="cyber"] .kit{border-top:1px solid var(--rule)}
+[data-skin="cyber"] .chapter--night{--teal:#00f0ff;--flip:#ff2bd6}
+[data-skin="cyber"] .chapter-fig .fig,[data-skin="cyber"] .kit-fig svg,[data-skin="cyber"] #synteny{filter:drop-shadow(0 0 7px rgba(0,240,255,.5)) drop-shadow(0 0 2px rgba(255,43,214,.55))}
+[data-skin="cyber"] .chapter-fig::before{-webkit-text-stroke-color:var(--flip);text-shadow:0 0 24px rgba(255,43,214,.5)}
+[data-skin="cyber"] .divider{filter:drop-shadow(0 0 6px var(--flip))}
+[data-skin="cyber"] .kit-stats b{text-shadow:0 0 18px currentColor;font-weight:700}
+[data-skin="cyber"] .kit-grid li{border:1px solid var(--rule);margin:-1px 0 0 -1px;padding:20px;background:rgba(15,13,31,.7);clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
+[data-skin="cyber"] .kit-grid li:hover{border-color:var(--teal);box-shadow:inset 0 0 24px rgba(0,240,255,.18)}
+[data-skin="cyber"] .kit-grid{border-top:0}
+[data-skin="cyber"] .rail .seg.on,[data-skin="cyber"] .rail .dot{box-shadow:0 0 10px var(--flip)}
+[data-skin="cyber"] .foot{border-top:1px solid var(--flip);--flip:#ff2bd6;--ink:#e9f7ff;--muted:#8a93b8}
+[data-skin="cyber"] .foot .big{max-width:22ch}
+@keyframes cy-blink{50%{opacity:0}}
+/* glitch: on the hero statement all the time (rare), and on the whole page while switching */
+@keyframes cy-glitch{0%,91%,100%{transform:none;clip-path:none}92%{transform:translate(-3px,1px) skewX(-6deg);clip-path:inset(12% 0 55% 0)}94%{transform:translate(3px,-1px);clip-path:inset(60% 0 8% 0)}96%{transform:translate(-1px,0) skewX(4deg);clip-path:inset(30% 0 30% 0)}98%{transform:none;clip-path:none}}
+@keyframes cy-switch{0%{filter:none;transform:none}20%{filter:hue-rotate(90deg) saturate(3);transform:translateX(-6px) skewX(-2deg)}40%{filter:invert(1);transform:translateX(5px)}60%{filter:hue-rotate(-120deg) contrast(1.6);transform:translateX(-2px) skewX(1deg)}100%{filter:none;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  [data-skin="cyber"] .statement{animation:cy-glitch 6s steps(1) infinite}
+  .skin-switching body{animation:cy-switch .5s steps(5) 1}
+}
+/* cyberpunk extras and easter eggs */
+[data-skin="cyber"] .chapter--night{background:#030208}
+.cy-hud{display:none}
+[data-skin="cyber"] .cy-hud{display:block;position:fixed;right:14px;bottom:12px;z-index:45;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--teal);background:rgba(3,2,8,.82);border:1px solid var(--teal);padding:5px 10px;cursor:pointer;box-shadow:0 0 12px rgba(0,240,255,.35);clip-path:polygon(8px 0,100% 0,100% 100%,0 100%,0 8px)}
+[data-skin="cyber"] .cy-hud.inv{color:var(--flip);border-color:var(--flip);box-shadow:0 0 12px rgba(255,43,214,.45)}
+.cy-toast{position:fixed;left:50%;top:72px;transform:translateX(-50%);z-index:70;max-width:min(92vw,560px);font-family:var(--mono);font-size:13px;color:#000;background:var(--ochre);padding:9px 16px;box-shadow:0 0 22px rgba(252,238,10,.55);clip-path:polygon(0 0,100% 0,100% 65%,calc(100% - 10px) 100%,0 100%);animation:cy-toast-in .25s steps(3)}
+.cy-toast.out{opacity:0;transition:opacity .5s}
+@keyframes cy-toast-in{from{transform:translateX(-50%) translateY(-12px) skewX(-12deg);opacity:0}}
+.cy-ant{position:fixed;left:-60px;z-index:65;pointer-events:none;filter:drop-shadow(0 0 6px #ff2bd6) hue-rotate(250deg) saturate(3);animation:cy-ant-run 4s linear forwards}
+@keyframes cy-ant-run{to{transform:translateX(calc(100vw + 140px))}}
+.cy-flip body{animation:cy-invert 2.6s cubic-bezier(.6,0,.3,1) 1;transform-origin:50% 50vh}
+@keyframes cy-invert{0%,100%{transform:none}30%,70%{transform:scaleX(-1)}}
+[data-skin="cyber"] .foot .inner::after{content:"5′-END OF TRANSMISSION-3′  //  no crickets were silenced in the making of this page";display:block;margin-top:34px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--rule);transition:color .3s}
+[data-skin="cyber"] .foot .inner:hover::after{color:var(--teal)}
+@media (max-width:600px){[data-skin="cyber"] .cy-hud{font-size:10px;right:8px;bottom:8px}}

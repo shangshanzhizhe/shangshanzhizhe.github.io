@@ -8,8 +8,9 @@
 <meta name="description" content="Shangzhe (Shawn) Zhang, evolutionary genomics: structural variation, chromosomal inversions, supergenes and centromeres.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Orbitron:wght@500;700;900&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="skin.js"></script>
 </head>
 <body class="home">
 
@@ -20,6 +21,7 @@
     <li><a href="#code">Code</a></li>
     <li><a href="cv.html">CV</a></li>
     <li><a href="#contact">Contact</a></li>
+    <li><button class="skin-btn" type="button" aria-pressed="false" title="Switch between the standard and the cyberpunk version">Cyberpunk</button></li>
   </ul>
 </div></nav>
 
@@ -132,7 +134,7 @@
 <section class="kit" id="code">
   <div class="ruler"></div>
   <div class="inner">
-    <p class="locus">Code · what I built along the way</p>
+    <p class="locus">Code &amp; tools · what I built along the way</p>
     <h2>The pipelines I wish I had found in Chinese. <span lang="zh">群体遗传学分析流程</span></h2>
     <div class="kit-fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 90 1200 170" role="img" aria-label="Animated pipeline of the population-genetics workflows: reads, variants, annotation, structure, demographic history, structural variants.">
 <path d="M110 150 H1090" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:2 8;stroke-linecap:round;fill:none"><animate attributeName="stroke-dashoffset" dur="1.2s" repeatCount="indefinite" values="10;0"/></path>
@@ -149,7 +151,7 @@
 <circle cx="1090" cy="150" r="26" style="fill:var(--paper);stroke:var(--flip);stroke-width:3"/><circle cx="1090" cy="150" r="26" style="fill:none;stroke:var(--flip);stroke-width:2"><animate attributeName="r" dur="7s" begin="0.0s" repeatCount="indefinite" values="26;26;44;26" keyTimes="0;0.01;0.12;1"/><animate attributeName="opacity" dur="7s" begin="0.0s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;0.01;0.12;1"/></circle><text x="1090" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" style="fill:var(--ink)">06</text><text x="1090" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="22" style="fill:var(--ink)">SVs</text><text x="1090" y="236" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" style="fill:var(--muted)">pan-genome</text>
 </svg></div>
     <div class="kit-cols">
-      <div><p>When I started in population genomics, almost nothing practical was written in Chinese. So I wrote down every pipeline I ran, step by step, and kept it public: mapping, GATK4 variant calling, annotation, population structure, PSMC and MSMC, structural variants, pan-genomes, assembly, transcriptomes and methylation.</p>
+      <div><p>When I started in population genomics, almost nothing practical was written in Chinese. So I wrote down every pipeline I ran, step by step, and kept it public: mapping, GATK4 variant calling, annotation, population structure, PSMC and MSMC, structural variants, pan-genomes, assembly, transcriptomes and methylation. Others have since added to it.</p>
       <p class="kit-link"><a href="https://github.com/shangshanzhizhe/Work_flow_of_population_genetics">Work_flow_of_population_genetics on GitHub →</a></p></div>
       <ul class="kit-stats">
         <li><b>120+</b><span>GitHub stars</span></li>
@@ -158,17 +160,18 @@
       </ul>
     </div>
     <ul class="kit-grid">
-      <li><p class="tag">Tool</p><h3><a href="https://github.com/shangshanzhizhe/contact-map-curator">contact-map-curator</a></h3><p>Curate genome assemblies interactively on Hi-C, Pore-C and CiFi contact maps, in the browser.</p></li>
-      <li><p class="tag">Tool</p><h3><a href="https://github.com/shangshanzhizhe/local_pca_mds">local_pca_mds</a></h3><p>Local population structure along the genome with PCA and MDS. How I look for inversions.</p></li>
-      <li><p class="tag">Hackathons</p><h3>SV hackathon reports</h3><p>Two peer-reviewed reports from international hackathons on structural-variant tools, <i>F1000Research</i> <a href="https://doi.org/10.12688/f1000research.51477.2">2021</a> and <a href="https://doi.org/10.12688/f1000research.110194.1">2022</a>.</p></li>
-      <li><p class="tag">Pipeline</p><h3><a href="https://github.com/shangshanzhizhe/YakPopulationSV">YakPopulationSV</a></h3><p>Population genetics of structural variants in yak domestication.</p></li>
-      <li><p class="tag">Pipeline</p><h3><a href="https://github.com/shangshanzhizhe/Formica_centromere">Formica_centromere</a></h3><p>Centromere analyses in <i>Formica</i> ants.</p></li>
+      <li><p class="tag">Hackathon 2020</p><h3><a href="https://github.com/collaborativebioinformatics/coronasv">CoronaSV</a></h3><p>Structural variants in SARS-CoV-2 from short and long reads, cross-checked across callers. Built in four days by a team of seven; my commits are the long-read part. <a href="https://doi.org/10.12688/f1000research.51477.2"><i>F1000Research</i> 2021</a></p></li>
+      <li><p class="tag">Hackathon 2021</p><h3><a href="https://github.com/collaborativebioinformatics/RPG_Pikachu">RPG</a></h3><p>Reference Panel Generator: writes common 1000 Genomes alleles into T2T-CHM13 and flags in-frame stop codons. <a href="https://doi.org/10.12688/f1000research.110194.1"><i>F1000Research</i> 2022</a></p></li>
+      <li><p class="tag">Tool · early prototype</p><h3><a href="https://github.com/shangshanzhizhe/contact-map-curator">contact-map-curator</a></h3><p>Curate genome assemblies interactively on Hi-C, Pore-C and CiFi contact maps, in the browser.</p></li>
+      <li><p class="tag">Scripts</p><h3><a href="https://github.com/shangshanzhizhe/local_pca_mds">local_pca_mds</a></h3><p>Local PCA and MDS along the genome. How I look for large inversions in SNP data.</p></li>
+      <li><p class="tag">Pipeline</p><h3><a href="https://github.com/shangshanzhizhe/YakPopulationSV">YakPopulationSV</a></h3><p>Long-read structural-variant workflows behind our yak domestication paper.</p></li>
       <li><p class="tag">Notes</p><h3><a href="https://github.com/shangshanzhizhe/bioinformatics_study">bioinformatics_study</a></h3><p>Classic bioinformatics algorithms re-implemented in Python. <span lang="zh">生物信息学基础算法</span></p></li>
     </ul>
   </div>
 </section>
 <div class="more-row"><div class="inner"><a href="cv.html">Publications and full CV →</a></div></div>
 </main>
+<div class="cy-hud" aria-hidden="true"></div>
 
 <footer class="foot" id="contact"><div class="inner">
   <p class="big">Happy to talk about inversions, supergenes and odd genomes.</p>
