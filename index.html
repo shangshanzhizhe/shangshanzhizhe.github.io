@@ -17,6 +17,7 @@
   <a class="who" href="#top">Shangzhe Zhang</a>
   <ul>
     <li><a href="#supergene">Research</a></li>
+    <li><a href="#code">Code</a></li>
     <li><a href="cv.html">CV</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -30,6 +31,7 @@
     <a class="seg" href="#song" style="--w:2" title="Cricket song" aria-label="Cricket song"></a>
     <a class="seg cen" href="#centromere" title="Centromere" aria-label="Centromere"></a>
     <a class="seg" href="#plateau" style="--w:2" title="Plateau genomes" aria-label="Plateau genomes"></a>
+    <a class="seg" href="#code" style="--w:1.2" title="Code" aria-label="Code"></a>
     <a class="seg" href="#contact" style="--w:.8" title="Contact" aria-label="Contact"></a>
     <span class="dot"></span>
   </div>
@@ -125,6 +127,44 @@
       <p class="step">Long-read genomes of yak, zokors, blind mole rats and spiny mice.</p>
       <p class="step">Which variants were selected during domestication, and how do species split, sometimes without geographic isolation?</p>
     </div>
+  </div>
+</section>
+<section class="kit" id="code">
+  <div class="ruler"></div>
+  <div class="inner">
+    <p class="locus">Code · what I built along the way</p>
+    <h2>The pipelines I wish I had found in Chinese. <span lang="zh">群体遗传学分析流程</span></h2>
+    <div class="kit-fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 90 1200 170" role="img" aria-label="Animated pipeline of the population-genetics workflows: reads, variants, annotation, structure, demographic history, structural variants.">
+<path d="M110 150 H1090" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:2 8;stroke-linecap:round;fill:none"><animate attributeName="stroke-dashoffset" dur="1.2s" repeatCount="indefinite" values="10;0"/></path>
+<circle r="5" cy="150" style="fill:var(--teal)"><animate attributeName="cx" dur="7s" begin="-0.0s" repeatCount="indefinite" values="110;1090"/><animate attributeName="opacity" dur="7s" begin="-0.0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.05;0.95;1"/></circle>
+<circle r="5" cy="150" style="fill:var(--flip)"><animate attributeName="cx" dur="7s" begin="-1.4s" repeatCount="indefinite" values="110;1090"/><animate attributeName="opacity" dur="7s" begin="-1.4s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.05;0.95;1"/></circle>
+<circle r="5" cy="150" style="fill:var(--teal)"><animate attributeName="cx" dur="7s" begin="-2.8s" repeatCount="indefinite" values="110;1090"/><animate attributeName="opacity" dur="7s" begin="-2.8s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.05;0.95;1"/></circle>
+<circle r="5" cy="150" style="fill:var(--flip)"><animate attributeName="cx" dur="7s" begin="-4.199999999999999s" repeatCount="indefinite" values="110;1090"/><animate attributeName="opacity" dur="7s" begin="-4.199999999999999s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.05;0.95;1"/></circle>
+<circle r="5" cy="150" style="fill:var(--teal)"><animate attributeName="cx" dur="7s" begin="-5.6s" repeatCount="indefinite" values="110;1090"/><animate attributeName="opacity" dur="7s" begin="-5.6s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.05;0.95;1"/></circle>
+<circle cx="110" cy="150" r="26" style="fill:var(--paper);stroke:var(--teal);stroke-width:3"/><circle cx="110" cy="150" r="26" style="fill:none;stroke:var(--teal);stroke-width:2"><animate attributeName="r" dur="7s" begin="-7.0s" repeatCount="indefinite" values="26;26;44;26" keyTimes="0;0.01;0.12;1"/><animate attributeName="opacity" dur="7s" begin="-7.0s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;0.01;0.12;1"/></circle><text x="110" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" style="fill:var(--ink)">01</text><text x="110" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="22" style="fill:var(--ink)">reads</text><text x="110" y="236" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" style="fill:var(--muted)">clean · map</text>
+<circle cx="306" cy="150" r="26" style="fill:var(--paper);stroke:var(--flip);stroke-width:3"/><circle cx="306" cy="150" r="26" style="fill:none;stroke:var(--flip);stroke-width:2"><animate attributeName="r" dur="7s" begin="-5.6s" repeatCount="indefinite" values="26;26;44;26" keyTimes="0;0.01;0.12;1"/><animate attributeName="opacity" dur="7s" begin="-5.6s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;0.01;0.12;1"/></circle><text x="306" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" style="fill:var(--ink)">02</text><text x="306" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="22" style="fill:var(--ink)">variants</text><text x="306" y="236" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" style="fill:var(--muted)">GATK4 · filter</text>
+<circle cx="502" cy="150" r="26" style="fill:var(--paper);stroke:var(--teal);stroke-width:3"/><circle cx="502" cy="150" r="26" style="fill:none;stroke:var(--teal);stroke-width:2"><animate attributeName="r" dur="7s" begin="-4.2s" repeatCount="indefinite" values="26;26;44;26" keyTimes="0;0.01;0.12;1"/><animate attributeName="opacity" dur="7s" begin="-4.2s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;0.01;0.12;1"/></circle><text x="502" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" style="fill:var(--ink)">03</text><text x="502" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="22" style="fill:var(--ink)">annotation</text><text x="502" y="236" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" style="fill:var(--muted)">ANNOVAR</text>
+<circle cx="698" cy="150" r="26" style="fill:var(--paper);stroke:var(--teal);stroke-width:3"/><circle cx="698" cy="150" r="26" style="fill:none;stroke:var(--teal);stroke-width:2"><animate attributeName="r" dur="7s" begin="-2.8s" repeatCount="indefinite" values="26;26;44;26" keyTimes="0;0.01;0.12;1"/><animate attributeName="opacity" dur="7s" begin="-2.8s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;0.01;0.12;1"/></circle><text x="698" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" style="fill:var(--ink)">04</text><text x="698" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="22" style="fill:var(--ink)">structure</text><text x="698" y="236" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" style="fill:var(--muted)">PCA · kinship</text>
+<circle cx="894" cy="150" r="26" style="fill:var(--paper);stroke:var(--teal);stroke-width:3"/><circle cx="894" cy="150" r="26" style="fill:none;stroke:var(--teal);stroke-width:2"><animate attributeName="r" dur="7s" begin="-1.4s" repeatCount="indefinite" values="26;26;44;26" keyTimes="0;0.01;0.12;1"/><animate attributeName="opacity" dur="7s" begin="-1.4s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;0.01;0.12;1"/></circle><text x="894" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" style="fill:var(--ink)">05</text><text x="894" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="22" style="fill:var(--ink)">history</text><text x="894" y="236" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" style="fill:var(--muted)">PSMC · MSMC</text>
+<circle cx="1090" cy="150" r="26" style="fill:var(--paper);stroke:var(--flip);stroke-width:3"/><circle cx="1090" cy="150" r="26" style="fill:none;stroke:var(--flip);stroke-width:2"><animate attributeName="r" dur="7s" begin="0.0s" repeatCount="indefinite" values="26;26;44;26" keyTimes="0;0.01;0.12;1"/><animate attributeName="opacity" dur="7s" begin="0.0s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;0.01;0.12;1"/></circle><text x="1090" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" style="fill:var(--ink)">06</text><text x="1090" y="212" text-anchor="middle" font-family="Georgia,serif" font-size="22" style="fill:var(--ink)">SVs</text><text x="1090" y="236" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" style="fill:var(--muted)">pan-genome</text>
+</svg></div>
+    <div class="kit-cols">
+      <div><p>When I started in population genomics, almost nothing practical was written in Chinese. So I wrote down every pipeline I ran, step by step, and kept it public: mapping, GATK4 variant calling, annotation, population structure, PSMC and MSMC, structural variants, pan-genomes, assembly, transcriptomes and methylation.</p>
+      <p class="kit-link"><a href="https://github.com/shangshanzhizhe/Work_flow_of_population_genetics">Work_flow_of_population_genetics on GitHub →</a></p></div>
+      <ul class="kit-stats">
+        <li><b>120+</b><span>GitHub stars</span></li>
+        <li><b>30+</b><span>forks</span></li>
+        <li><b>2019</b><span>online since</span></li>
+      </ul>
+    </div>
+    <ul class="kit-grid">
+      <li><p class="tag">Tool</p><h3><a href="https://github.com/shangshanzhizhe/contact-map-curator">contact-map-curator</a></h3><p>Curate genome assemblies interactively on Hi-C, Pore-C and CiFi contact maps, in the browser.</p></li>
+      <li><p class="tag">Tool</p><h3><a href="https://github.com/shangshanzhizhe/local_pca_mds">local_pca_mds</a></h3><p>Local population structure along the genome with PCA and MDS. How I look for inversions.</p></li>
+      <li><p class="tag">Hackathons</p><h3>SV hackathon reports</h3><p>Two peer-reviewed reports from international hackathons on structural-variant tools, <i>F1000Research</i> <a href="https://doi.org/10.12688/f1000research.51477.2">2021</a> and <a href="https://doi.org/10.12688/f1000research.110194.1">2022</a>.</p></li>
+      <li><p class="tag">Pipeline</p><h3><a href="https://github.com/shangshanzhizhe/YakPopulationSV">YakPopulationSV</a></h3><p>Population genetics of structural variants in yak domestication.</p></li>
+      <li><p class="tag">Pipeline</p><h3><a href="https://github.com/shangshanzhizhe/Formica_centromere">Formica_centromere</a></h3><p>Centromere analyses in <i>Formica</i> ants.</p></li>
+      <li><p class="tag">Notes</p><h3><a href="https://github.com/shangshanzhizhe/bioinformatics_study">bioinformatics_study</a></h3><p>Classic bioinformatics algorithms re-implemented in Python. <span lang="zh">生物信息学基础算法</span></p></li>
+    </ul>
   </div>
 </section>
 <div class="more-row"><div class="inner"><a href="cv.html">Publications and full CV →</a></div></div>
