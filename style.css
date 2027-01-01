@@ -375,3 +375,10 @@ body.home::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5
 [data-skin="cyber"] .foot .inner::after{content:"5′-END OF TRANSMISSION-3′  //  no crickets were silenced in the making of this page";display:block;margin-top:34px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--rule);transition:color .3s}
 [data-skin="cyber"] .foot .inner:hover::after{color:var(--teal)}
 @media (max-width:600px){[data-skin="cyber"] .cy-hud{font-size:10px;right:8px;bottom:8px}}
+
+/* outside of research: only exists in the cyberpunk skin */
+.offduty{display:none}
+[data-skin="cyber"] .offduty{display:block;padding:clamp(50px,9vh,110px) 0;border-top:1px solid var(--rule)}
+.offduty figure{margin:clamp(20px,4vh,40px) 0 0;position:relative;max-width:980px}
+.offduty img{display:block;width:100%;height:auto;border:1px solid var(--teal);box-shadow:0 0 0 1px #000,-8px 8px 0 var(--flip),0 0 40px rgba(0,240,255,.25);clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,26px 100%,0 calc(100% - 26px))}
+.offduty figcaption{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--muted);margin-top:16px}
